@@ -1,0 +1,30 @@
+
+# LLM API Providers
+google-genai
+groq
+mistralai
+
+# Environment Variables
+python-dotenv
+
+# LangChain Framework
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+langchain-groq
+langchain-mistralai
+
+# API Development
+requests
+httpx
+
+# Data Handling
+pandas
+numpy
+
+# UI
+streamlit
+
+# Jupyter Notebook
+ipykernel
